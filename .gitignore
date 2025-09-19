@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual env
+.venv/
+
+# Local env
+.env
+.env.*
+
+# OS / Editors
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Archives
+*.tar.gz
+*.zip
+
+# Node (in case)
+node_modules/
